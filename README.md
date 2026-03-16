@@ -126,17 +126,11 @@ curl --location 'http://localhost:9090/chat/question' \
     "question": " What Are All 10 Stocks Warren Buffett Is Selling? Traduza para portugues a resposta"
 }'
 ```
-
-# AI Financial Analyst Design System
-
-![Design System](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/d5tr7bc7gvdwp2e9kvvo.gif)
-
+ 
 
 ### Next Steps
 
 1. **Benchmarks between reasoning models vs general models**: Explore enhancements in preparing the data for the LLM, including adding more contextual data to improve the generated responses.
 2. **Discover new concepts of RAGStorage Optimization**: Best improvent to prevent hallucinations.
 3. **Serverless Architecute**: Check cost and performance using different cloud providers like: AWS, Azure or GCP.
-
-### Medium Story
-[GenAI Design Patterns to Build a Next-Generation Financial Analysis Application and IA Benchmark](https://l-nascimento-scr.medium.com/genai-design-patterns-to-build-a-next-generation-financial-analysis-application-and-ia-benchmark-9084c021aa33)
+ 
